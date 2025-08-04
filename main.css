@@ -1,0 +1,65 @@
+body {
+    font-family: Roboto, sans-serif;
+    background-color: #9598c2;
+    color: #000;
+}
+
+.navbar {
+    background-color: #7378c2;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-catalogo .nav-link.active:hover{
+    color: #000000;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #ffffff;
+    color: #000;
+}
+
+#catalogo button{
+    color: #000;
+    background-color: #ffffff;
+    margin: 5px;
+}
+
+.section-title{
+    font-family: "Josefin Sans", sans-serif;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+@media (max-width: 1920px) {
+    .carousel-item img {
+        height: 720px;
+        width: 1920px;
+        align-items: center;
+    }
+
+    .catalogo img{
+height: auto;
+    }
+}
+
+#contato button{
+    background-color: #7378c2;
+    color: #000000;
+}
+
+#contato{
+    color: #000;
+    background-color: #9598c2;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #000;
+}
